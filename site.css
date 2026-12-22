@@ -39,3 +39,6 @@ main{max-width:1240px}.foot small,.price-note{color:#8b96b5}.foot nav.foot-sub{c
 @media(max-width:560px){.tabs{gap:6px}.tab>a{padding:11px 9px;font-size:.78rem;letter-spacing:0}.li{font-size:.88rem;gap:10px;padding:16px}.hvd-tabs button{padding:0 13px}.trio .teaser{align-items:flex-start}.teaser .ring-icon{width:64px;height:64px}.page-hero{padding:44px 16px 6px}.page-hero h1{font-size:1.8rem}}
 .founder-text .btn-blue{color:#fff}.founder-text .btn-gold{color:var(--gold)}
 @media(max-width:560px){.nav{padding-inline:12px}.tabs{gap:5px;justify-content:space-between}.tab>a{padding:12px 7px;font-size:.74rem}}
+.tab .sf{width:20px;height:20px;flex-shrink:0}.teaser .ring-icon img.sf{width:46%;height:46%;border-radius:0;object-fit:contain}
+.sf-big{display:block;width:96px;height:96px;margin:0 auto 18px}
+@media(max-width:900px){.tab .sf{display:none}}
