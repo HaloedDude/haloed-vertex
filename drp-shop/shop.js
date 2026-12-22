@@ -52,7 +52,7 @@
         <a href="datenschutz.html">Datenschutz</a>
         <a href="impressum.html">Impressum</a>
       </nav>
-      <small>Ein Shop von <a href="../index.html">Haloed Vertex</a> &nbsp;&bull;&nbsp; Verkauf mit Erlaubnis der Deutschland Roleplay (D:RP) Serverleitung &nbsp;&bull;&nbsp; Nicht verbunden mit der Roblox Corporation.</small>
+      <small>Ein Shop von Haloed Vertex &nbsp;&bull;&nbsp; Verkauf mit Erlaubnis der Deutschland Roleplay (D:RP) Serverleitung &nbsp;&bull;&nbsp; Nicht verbunden mit der Roblox Corporation.</small>
     </div></footer>
     <div class="overlay" id="overlay"></div>
     <aside class="drawer" id="drawer" aria-label="Warenkorb" aria-hidden="true">
